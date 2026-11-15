@@ -1,6 +1,94 @@
 {
   "registros": [
     {
+      "data": "2026-11-10",
+      "horario": "8 PM",
+      "programa": "Dancing with the Stars",
+      "rede": "ABC",
+      "rating": "1.59",
+      "publico": "7.39",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "8 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.44",
+      "publico": "6.10",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "8 PM",
+      "programa": "Best Medicine",
+      "rede": "FOX",
+      "rating": "0.28",
+      "publico": "3.55",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "8 PM",
+      "programa": "WWE NXT",
+      "rede": "CW",
+      "rating": "0.11",
+      "publico": "0.59",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "9 PM",
+      "programa": "NCIS: New York",
+      "rede": "CBS",
+      "rating": "0.37",
+      "publico": "4.92",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "9 PM",
+      "programa": "Doc",
+      "rede": "FOX",
+      "rating": "0.17",
+      "publico": "2.08",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "10 PM",
+      "programa": "NCIS: Origins",
+      "rede": "CBS",
+      "rating": "0.30",
+      "publico": "4.15",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
+      "data": "2026-11-10",
+      "horario": "10 PM",
+      "programa": "Michael Strahan's Iconic Fashion",
+      "rede": "ABC",
+      "rating": "0.29",
+      "publico": "2.26",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/tuesday-tv-ratings-111026-best-medicine.html"
+    },
+    {
       "data": "2026-11-09",
       "horario": "8:30 PM",
       "programa": "The Fall and Rise of Reggie Dinkins",
@@ -78,6 +166,105 @@
       "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-11926-line-of-fire.html"
     },
     {
+      "data": "2026-11-08",
+      "horario": "8 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "0.99",
+      "publico": "4.27",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "8 PM",
+      "programa": "The Simpsons",
+      "rede": "FOX",
+      "rating": "0.54",
+      "publico": "2.16",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "8 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.27",
+      "publico": "4.94",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "8 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": "0.26",
+      "publico": "3.10",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "9 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.32",
+      "publico": "1.10",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "9 PM",
+      "programa": "Beauty and the Beast",
+      "rede": "ABC",
+      "rating": "0.19",
+      "publico": "1.45",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "9 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.15",
+      "publico": "2.72",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "9:30 PM",
+      "programa": "Grimsburg",
+      "rede": "FOX",
+      "rating": "0.21",
+      "publico": "0.87",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
+      "data": "2026-11-08",
+      "horario": "10 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.10",
+      "publico": "2.03",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-11826-cupertino-jumps.html"
+    },
+    {
       "data": "2026-11-06",
       "horario": "8:30 PM",
       "programa": "Newlyweds",
@@ -115,9 +302,20 @@
       "horario": "9 PM",
       "programa": "Dateline NBC",
       "rede": "NBC",
-      "rating": "0.16",
+      "rating": "0.18",
       "publico": "2.14",
       "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/friday-tv-ratings-11626-sheriff-country.html"
+    },
+    {
+      "data": "2026-11-06",
+      "horario": "9 PM",
+      "programa": "Law & Order Toronto: Criminal Intent",
+      "rede": "CW",
+      "rating": "0.03",
+      "publico": "0.25",
+      "tipo": "Reprise",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/11/friday-tv-ratings-11626-sheriff-country.html"
     },
@@ -358,9 +556,9 @@
       "programa": "WWE NXT",
       "rede": "CW",
       "rating": "0.13",
-      "publico": null,
+      "publico": "0.55",
       "tipo": "",
-      "obs": "parcial",
+      "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-11426-abbott.html"
     },
     {
@@ -4727,5 +4925,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-11-12"
+  "ultima_verificacao": "2026-11-15"
 }
