@@ -1,6 +1,149 @@
 {
   "registros": [
     {
+      "data": "2026-11-11",
+      "horario": "8 PM",
+      "programa": "Survivor",
+      "rede": "CBS",
+      "rating": "0.84",
+      "publico": "4.80",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "8 PM",
+      "programa": "Chicago Med",
+      "rede": "NBC",
+      "rating": "0.46",
+      "publico": "5.98",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "8 PM",
+      "programa": "Scrubs",
+      "rede": "ABC",
+      "rating": "0.40",
+      "publico": "2.78",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "8 PM",
+      "programa": "The Floor",
+      "rede": "FOX",
+      "rating": "0.35",
+      "publico": "2.45",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "8 PM",
+      "programa": "Police 24/7",
+      "rede": "CW",
+      "rating": "0.05",
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "8:30 PM",
+      "programa": "Abbott Elementary",
+      "rede": "ABC",
+      "rating": "0.43",
+      "publico": "2.54",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "9 PM",
+      "programa": "Chicago Fire",
+      "rede": "NBC",
+      "rating": "0.39",
+      "publico": "5.34",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "9 PM",
+      "programa": "Celebrity Wheel of Fortune",
+      "rede": "ABC",
+      "rating": "0.25",
+      "publico": "1.76",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "9 PM",
+      "programa": "99 to Beat",
+      "rede": "FOX",
+      "rating": "0.20",
+      "publico": "1.64",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "9 PM",
+      "programa": "The Great American Road Rally: Celebrity Edition",
+      "rede": "CW",
+      "rating": "0.03",
+      "publico": null,
+      "tipo": "",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "9:30 PM",
+      "programa": "The Amazing Race",
+      "rede": "CBS",
+      "rating": "0.36",
+      "publico": "2.65",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "10 PM",
+      "programa": "Chicago PD",
+      "rede": "NBC",
+      "rating": "0.34",
+      "publico": "4.09",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
+      "data": "2026-11-11",
+      "horario": "10 PM",
+      "programa": "Shark Tank",
+      "rede": "ABC",
+      "rating": "0.21",
+      "publico": "1.56",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111126-floor.html"
+    },
+    {
       "data": "2026-11-10",
       "horario": "8 PM",
       "programa": "Dancing with the Stars",
@@ -4925,5 +5068,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-11-15"
+  "ultima_verificacao": "2026-11-16"
 }
