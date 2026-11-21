@@ -1,6 +1,160 @@
 {
   "registros": [
     {
+      "data": "2026-11-16",
+      "horario": "8 PM",
+      "programa": "FBI",
+      "rede": "CBS",
+      "rating": "0.40",
+      "publico": "6.29",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "8 PM",
+      "programa": "St. Denis Medical",
+      "rede": "NBC",
+      "rating": "0.29",
+      "publico": "2.31",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "8 PM",
+      "programa": "Name That Tune",
+      "rede": "FOX",
+      "rating": "0.22",
+      "publico": "1.62",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "8 PM",
+      "programa": "Love Story: John F. Kennedy Jr. & Carolyn Bessette",
+      "rede": "ABC",
+      "rating": "0.16",
+      "publico": "2.28",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "8 PM",
+      "programa": "Private Eyes West Coast",
+      "rede": "CW",
+      "rating": "0.03",
+      "publico": "0.38",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "8:30 PM",
+      "programa": "The Fall and Rise of Reggie Dinkins",
+      "rede": "NBC",
+      "rating": "0.21",
+      "publico": "1.54",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "9 PM",
+      "programa": "The Voice",
+      "rede": "NBC",
+      "rating": "0.25",
+      "publico": "3.56",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "9 PM",
+      "programa": "CIA",
+      "rede": "CBS",
+      "rating": "0.24",
+      "publico": "4.05",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "9 PM",
+      "programa": "Celebrity Weakest Link",
+      "rede": "FOX",
+      "rating": "0.18",
+      "publico": "1.86",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "9 PM",
+      "programa": "Love Story: John F. Kennedy Jr. & Carolyn Bessette",
+      "rede": "ABC",
+      "rating": "0.11",
+      "publico": "1.65",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "9 PM",
+      "programa": "Law & Order Toronto: Criminal Intent",
+      "rede": "CW",
+      "rating": "0.03",
+      "publico": "0.36",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "10 PM",
+      "programa": "Line of Fire",
+      "rede": "NBC",
+      "rating": "0.17",
+      "publico": "2.55",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "10 PM",
+      "programa": "Harlan Coben's Final Twist",
+      "rede": "CBS",
+      "rating": "0.14",
+      "publico": "1.99",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-16",
+      "horario": "10 PM",
+      "programa": "John and Carolyn: Love, Beauty and Loss",
+      "rede": "ABC",
+      "rating": "0.11",
+      "publico": "1.43",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
       "data": "2026-11-11",
       "horario": "8 PM",
       "programa": "Survivor",
@@ -5063,10 +5217,15 @@
   ],
   "pendentes": [
     {
+      "data": "2026-11-15",
+      "url": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html",
+      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
+    },
+    {
       "data": "2026-10-23",
       "url": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-11-16"
+  "ultima_verificacao": "2026-11-21"
 }
