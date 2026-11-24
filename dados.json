@@ -1,6 +1,160 @@
 {
   "registros": [
     {
+      "data": "2026-11-19",
+      "horario": "8 PM",
+      "programa": "Georgie & Mandy's First Marriage",
+      "rede": "CBS",
+      "rating": "0.45",
+      "publico": "5.78",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "8 PM",
+      "programa": "9-1-1",
+      "rede": "ABC",
+      "rating": "0.43",
+      "publico": "4.61",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "8 PM",
+      "programa": "The Traitors: New Blood",
+      "rede": "NBC",
+      "rating": "0.36",
+      "publico": "2.33",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "8 PM",
+      "programa": "Hell's Kitchen",
+      "rede": "FOX",
+      "rating": "0.23",
+      "publico": "1.64",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "8 PM",
+      "programa": "Scrabble",
+      "rede": "CW",
+      "rating": "0.07",
+      "publico": "0.54",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "8:30 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.34",
+      "publico": "3.84",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "9 PM",
+      "programa": "9-1-1: Nashville",
+      "rede": "ABC",
+      "rating": "0.34",
+      "publico": "3.93",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "9 PM",
+      "programa": "The Traitors: New Blood",
+      "rede": "NBC",
+      "rating": "0.30",
+      "publico": "1.96",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "9 PM",
+      "programa": "Elsbeth",
+      "rede": "CBS",
+      "rating": "0.23",
+      "publico": "3.92",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "9 PM",
+      "programa": "Next Level Baker",
+      "rede": "FOX",
+      "rating": "0.13",
+      "publico": "1.10",
+      "tipo": "Estreia",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "9 PM",
+      "programa": "Trivial Pursuit",
+      "rede": "CW",
+      "rating": "0.05",
+      "publico": "0.53",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "10 PM",
+      "programa": "Grey's Anatomy",
+      "rede": "ABC",
+      "rating": "0.24",
+      "publico": "2.50",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "10 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.20",
+      "publico": "3.38",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-19",
+      "horario": "10 PM",
+      "programa": "The Tonight Show",
+      "rede": "NBC",
+      "rating": "0.12",
+      "publico": "0.95",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
       "data": "2026-11-16",
       "horario": "8 PM",
       "programa": "FBI",
@@ -5217,6 +5371,11 @@
   ],
   "pendentes": [
     {
+      "data": "2026-11-18",
+      "url": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html",
+      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
+    },
+    {
       "data": "2026-11-15",
       "url": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
@@ -5227,5 +5386,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-11-21"
+  "ultima_verificacao": "2026-11-24"
 }
