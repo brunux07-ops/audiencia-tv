@@ -1,6 +1,490 @@
 {
   "registros": [
     {
+      "data": "2026-12-01",
+      "horario": "8 PM",
+      "programa": "Dancing with the Holidays",
+      "rede": "ABC",
+      "rating": "0.52",
+      "publico": "4.41",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "8 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.42",
+      "publico": "6.42",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "8 PM",
+      "programa": "Best Medicine",
+      "rede": "FOX",
+      "rating": "0.29",
+      "publico": "3.91",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "8 PM",
+      "programa": "WWE NXT",
+      "rede": "CW",
+      "rating": "0.11",
+      "publico": "0.57",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "9 PM",
+      "programa": "NCIS: New York",
+      "rede": "CBS",
+      "rating": "0.32",
+      "publico": "5.00",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "9 PM",
+      "programa": "Doc",
+      "rede": "FOX",
+      "rating": "0.26",
+      "publico": "2.35",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "9 PM",
+      "programa": "CMA Country Christmas",
+      "rede": "ABC",
+      "rating": "0.23",
+      "publico": "3.59",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "10 PM",
+      "programa": "NCIS: Origins",
+      "rede": "CBS",
+      "rating": "0.30",
+      "publico": "4.25",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-12-01",
+      "horario": "10 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": "0.17",
+      "publico": "1.99",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12126-dancing-with.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "8:30 PM",
+      "programa": "The Voice",
+      "rede": "NBC",
+      "rating": "0.29",
+      "publico": "3.66",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "9 PM",
+      "programa": "CIA",
+      "rede": "CBS",
+      "rating": "0.21",
+      "publico": "3.85",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "9 PM",
+      "programa": "Celebrity Weakest Link",
+      "rede": "FOX",
+      "rating": "0.15",
+      "publico": "1.73",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "9 PM",
+      "programa": "Law & Order Toronto: Criminal Intent",
+      "rede": "CW",
+      "rating": "0.04",
+      "publico": "0.38",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "10 PM",
+      "programa": "Santa Claus Is Comin' to Town",
+      "rede": "ABC",
+      "rating": "0.23",
+      "publico": "1.68",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "10 PM",
+      "programa": "Christmas at Graceland",
+      "rede": "NBC",
+      "rating": "0.22",
+      "publico": "2.36",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-30",
+      "horario": "10 PM",
+      "programa": "Harlan Coben's Final Twist",
+      "rede": "CBS",
+      "rating": "0.11",
+      "publico": "2.15",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-113026-santa-claus-is.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "8 PM",
+      "programa": "The Simpsons",
+      "rede": "FOX",
+      "rating": "0.94",
+      "publico": "3.76",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "8 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "0.44",
+      "publico": "1.95",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "8 PM",
+      "programa": "Marshals",
+      "rede": "CBS",
+      "rating": "0.40",
+      "publico": "6.72",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "9 PM",
+      "programa": "Tracker",
+      "rede": "CBS",
+      "rating": "0.33",
+      "publico": "6.77",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "9 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.28",
+      "publico": "1.13",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "9:30 PM",
+      "programa": "Grimsburg",
+      "rede": "FOX",
+      "rating": "0.21",
+      "publico": "0.89",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-29",
+      "horario": "10 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.17",
+      "publico": "2.65",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-112926-sound-of-music.html"
+    },
+    {
+      "data": "2026-11-27",
+      "horario": "10 PM",
+      "programa": "Boston Blue",
+      "rede": "CBS",
+      "rating": "0.16",
+      "publico": "1.71",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-112726-flintstone.html"
+    },
+    {
+      "data": "2026-11-26",
+      "horario": "9 PM",
+      "programa": "The Floor",
+      "rede": "FOX",
+      "rating": "1.14",
+      "publico": "4.79",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-112626-next-level.html"
+    },
+    {
+      "data": "2026-11-26",
+      "horario": "9 PM",
+      "programa": "Elsbeth",
+      "rede": "CBS",
+      "rating": "0.10",
+      "publico": "1.08",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-112626-next-level.html"
+    },
+    {
+      "data": "2026-11-26",
+      "horario": "9 PM",
+      "programa": "Trivial Pursuit",
+      "rede": "CW",
+      "rating": "0.04",
+      "publico": "0.33",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-112626-next-level.html"
+    },
+    {
+      "data": "2026-11-26",
+      "horario": "10 PM",
+      "programa": "Next Level Baker",
+      "rede": "FOX",
+      "rating": "0.46",
+      "publico": "2.14",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-112626-next-level.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "8 PM",
+      "programa": "Survivor",
+      "rede": "CBS",
+      "rating": "0.63",
+      "publico": "4.37",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "8 PM",
+      "programa": "Mickey's Christmas Carol",
+      "rede": "ABC",
+      "rating": "0.36",
+      "publico": "2.70",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "8 PM",
+      "programa": "Countdown to Macy's Thanksgiving Day Parade",
+      "rede": "NBC",
+      "rating": "0.31",
+      "publico": "2.47",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "8 PM",
+      "programa": "The Wizard of Oz",
+      "rede": "CW",
+      "rating": "0.16",
+      "publico": "1.17",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "8:30 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "9 PM",
+      "programa": "A Saturday Night Live Thanksgiving",
+      "rede": "NBC",
+      "rating": "0.29",
+      "publico": "2.01",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "9:30 PM",
+      "programa": "The Amazing Race",
+      "rede": "CBS",
+      "rating": "0.37",
+      "publico": "2.73",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "9:30 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-25",
+      "horario": "10:30 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-112526-mickeys.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "8 PM",
+      "programa": "Dancing with the Stars",
+      "rede": "ABC",
+      "rating": "2.42",
+      "publico": "9.45",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "8 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.30",
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "8 PM",
+      "programa": "WWE NXT",
+      "rede": "CW",
+      "rating": "0.08",
+      "publico": "0.64",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "8 PM",
+      "programa": "Best Medicine",
+      "rede": "FOX",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "9 PM",
+      "programa": "NCIS: New York",
+      "rede": "CBS",
+      "rating": "0.23",
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "9 PM",
+      "programa": "Doc",
+      "rede": "FOX",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
+      "data": "2026-11-24",
+      "horario": "10 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.18",
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-112426-dancing-with.html"
+    },
+    {
       "data": "2026-11-19",
       "horario": "8 PM",
       "programa": "Georgie & Mandy's First Marriage",
@@ -153,6 +637,116 @@
       "tipo": "Reprise",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/11/thursday-tv-ratings-111926-traitors-new.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "8 PM",
+      "programa": "The 60th Annual CMA Awards",
+      "rede": "ABC",
+      "rating": "1.01",
+      "publico": "7.62",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "8 PM",
+      "programa": "Survivor",
+      "rede": "CBS",
+      "rating": "0.79",
+      "publico": "4.51",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "8 PM",
+      "programa": "Chicago Med",
+      "rede": "NBC",
+      "rating": "0.34",
+      "publico": "5.07",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "8 PM",
+      "programa": "The Floor",
+      "rede": "FOX",
+      "rating": "0.24",
+      "publico": "2.10",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "8 PM",
+      "programa": "Police 24/7",
+      "rede": "CW",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "9 PM",
+      "programa": "Chicago Fire",
+      "rede": "NBC",
+      "rating": "0.33",
+      "publico": "4.53",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "9 PM",
+      "programa": "99 to Beat",
+      "rede": "FOX",
+      "rating": "0.21",
+      "publico": "1.51",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "9 PM",
+      "programa": "Crime Nation",
+      "rede": "CW",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "9:30 PM",
+      "programa": "The Amazing Race",
+      "rede": "CBS",
+      "rating": "0.36",
+      "publico": "2.51",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
+    },
+    {
+      "data": "2026-11-18",
+      "horario": "10 PM",
+      "programa": "Chicago PD",
+      "rede": "NBC",
+      "rating": "0.26",
+      "publico": "3.47",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html"
     },
     {
       "data": "2026-11-16",
@@ -5371,11 +5965,6 @@
   ],
   "pendentes": [
     {
-      "data": "2026-11-18",
-      "url": "https://www.thetvratingsguide.com/2026/11/wednesday-tv-ratings-111826-cma-awards.html",
-      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
-    },
-    {
       "data": "2026-11-15",
       "url": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
@@ -5386,5 +5975,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-11-24"
+  "ultima_verificacao": "2026-12-08"
 }
