@@ -1,6 +1,182 @@
 {
   "registros": [
     {
+      "data": "2026-12-08",
+      "horario": "8 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.47",
+      "publico": "6.11",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "8 PM",
+      "programa": "2026 Rock & Roll Hall of Fame Induction Ceremony",
+      "rede": "ABC",
+      "rating": "0.46",
+      "publico": "3.79",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "8 PM",
+      "programa": "Alan Jackson: The Last Show",
+      "rede": "NBC",
+      "rating": "0.35",
+      "publico": "4.65",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "8 PM",
+      "programa": "Best Medicine",
+      "rede": "FOX",
+      "rating": "0.22",
+      "publico": "3.37",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "8 PM",
+      "programa": "WWE Raw",
+      "rede": "CW",
+      "rating": "0.09",
+      "publico": "0.61",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "9 PM",
+      "programa": "NCIS: New York",
+      "rede": "CBS",
+      "rating": "0.32",
+      "publico": "4.80",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "9 PM",
+      "programa": "TMZ Investigates: Presley Gerber",
+      "rede": "FOX",
+      "rating": "0.09",
+      "publico": "0.92",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "10 PM",
+      "programa": "NCIS: Origins",
+      "rede": "CBS",
+      "rating": "0.26",
+      "publico": "3.94",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "10 PM",
+      "programa": "Password",
+      "rede": "NBC",
+      "rating": "0.18",
+      "publico": "1.91",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-12826-rock-roll-hall.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "8:30 PM",
+      "programa": "The Fall and Rise of Reggie Dinkins",
+      "rede": "NBC",
+      "rating": "0.20",
+      "publico": "1.68",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "9 PM",
+      "programa": "The Voice",
+      "rede": "NBC",
+      "rating": "0.24",
+      "publico": "3.56",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "9 PM",
+      "programa": "CIA",
+      "rede": "CBS",
+      "rating": "0.23",
+      "publico": "3.72",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "9 PM",
+      "programa": "Name That Tune",
+      "rede": "FOX",
+      "rating": "0.14",
+      "publico": "1.10",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "9 PM",
+      "programa": "Law & Order Toronto: Criminal Intent",
+      "rede": "CW",
+      "rating": "0.03",
+      "publico": "0.42",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "10 PM",
+      "programa": "Christmas in Rockefeller Center",
+      "rede": "NBC",
+      "rating": "0.14",
+      "publico": "1.87",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "10 PM",
+      "programa": "Harlan Coben's Final Twist",
+      "rede": "CBS",
+      "rating": "0.12",
+      "publico": "2.13",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-12726-cia-rebounds-as.html"
+    },
+    {
       "data": "2026-12-06",
       "horario": "7:30 PM",
       "programa": "60 Minutes",
@@ -6426,5 +6602,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-09"
+  "ultima_verificacao": "2026-12-12"
 }
