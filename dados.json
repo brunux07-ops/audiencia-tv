@@ -1,6 +1,149 @@
 {
   "registros": [
     {
+      "data": "2026-12-09",
+      "horario": "8 PM",
+      "programa": "Survivor",
+      "rede": "CBS",
+      "rating": "0.85",
+      "publico": "4.88",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "8 PM",
+      "programa": "Chicago Med",
+      "rede": "NBC",
+      "rating": "0.44",
+      "publico": "5.80",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "8 PM",
+      "programa": "Scrubs",
+      "rede": "ABC",
+      "rating": "0.44",
+      "publico": "2.93",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "8 PM",
+      "programa": "The Floor",
+      "rede": "FOX",
+      "rating": "0.27",
+      "publico": "2.50",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "8 PM",
+      "programa": "Best Christmas Movies Ever!",
+      "rede": "CW",
+      "rating": "0.04",
+      "publico": "0.43",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "8:30 PM",
+      "programa": "Abbott Elementary",
+      "rede": "ABC",
+      "rating": "0.36",
+      "publico": "2.42",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "9 PM",
+      "programa": "Chicago Fire",
+      "rede": "NBC",
+      "rating": "0.44",
+      "publico": "5.40",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "9 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.20",
+      "publico": "1.64",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "9 PM",
+      "programa": "99 to Beat",
+      "rede": "FOX",
+      "rating": "0.17",
+      "publico": "1.75",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "9:30 PM",
+      "programa": "The Amazing Race",
+      "rede": "CBS",
+      "rating": "0.41",
+      "publico": "3.18",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "9:30 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.16",
+      "publico": "1.43",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "10 PM",
+      "programa": "Chicago PD",
+      "rede": "NBC",
+      "rating": "0.32",
+      "publico": "4.21",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "10 PM",
+      "programa": "Shark Tank",
+      "rede": "ABC",
+      "rating": "0.15",
+      "publico": "1.25",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-12926-scrubs-and.html"
+    },
+    {
       "data": "2026-12-08",
       "horario": "8 PM",
       "programa": "NCIS",
@@ -6602,5 +6745,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-12"
+  "ultima_verificacao": "2026-12-13"
 }
