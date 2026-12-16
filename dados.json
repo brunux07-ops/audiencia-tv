@@ -1,6 +1,83 @@
 {
   "registros": [
     {
+      "data": "2026-12-11",
+      "horario": "8 PM",
+      "programa": "A Saturday Night Live Christmas",
+      "rede": "NBC",
+      "rating": "0.30",
+      "publico": "2.58",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "8 PM",
+      "programa": "Sheriff Country",
+      "rede": "CBS",
+      "rating": "0.30",
+      "publico": "5.47",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "8 PM",
+      "programa": "Celebrity Wheel of Fortune",
+      "rede": "ABC",
+      "rating": "0.26",
+      "publico": "3.02",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "9 PM",
+      "programa": "Fire Country",
+      "rede": "CBS",
+      "rating": "0.25",
+      "publico": "4.23",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "9 PM",
+      "programa": "20/20",
+      "rede": "ABC",
+      "rating": "0.24",
+      "publico": "2.86",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "10 PM",
+      "programa": "Dateline NBC",
+      "rede": "NBC",
+      "rating": "0.18",
+      "publico": "1.82",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "10 PM",
+      "programa": "Boston Blue",
+      "rede": "CBS",
+      "rating": "0.16",
+      "publico": "3.75",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html"
+    },
+    {
       "data": "2026-12-10",
       "horario": "8 PM",
       "programa": "NBC100: The Live Celebration",
