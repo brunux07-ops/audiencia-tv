@@ -1,6 +1,127 @@
 {
   "registros": [
     {
+      "data": "2026-12-10",
+      "horario": "8 PM",
+      "programa": "NBC100: The Live Celebration",
+      "rede": "NBC",
+      "rating": "0.41",
+      "publico": "4.26",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "8 PM",
+      "programa": "Georgie & Mandy's First Marriage",
+      "rede": "CBS",
+      "rating": "0.34",
+      "publico": "5.22",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "8 PM",
+      "programa": "Press Your Luck",
+      "rede": "ABC",
+      "rating": "0.28",
+      "publico": "2.49",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "8 PM",
+      "programa": "Hell's Kitchen",
+      "rede": "FOX",
+      "rating": "0.23",
+      "publico": "1.50",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "8 PM",
+      "programa": "Yogi's First Christmas",
+      "rede": "CW",
+      "rating": "0.05",
+      "publico": "0.39",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "8:30 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.28",
+      "publico": "3.52",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "9 PM",
+      "programa": "Ghosts",
+      "rede": "CBS",
+      "rating": "0.32",
+      "publico": "3.80",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "9 PM",
+      "programa": "Can You Hide... Shaq?",
+      "rede": "ABC",
+      "rating": "0.16",
+      "publico": "1.34",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "9 PM",
+      "programa": "Next Level Baker",
+      "rede": "FOX",
+      "rating": "0.15",
+      "publico": "1.08",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "10 PM",
+      "programa": "Elsbeth",
+      "rede": "CBS",
+      "rating": "0.18",
+      "publico": "3.13",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "10 PM",
+      "programa": "Can You Hide... Shaq?",
+      "rede": "ABC",
+      "rating": "0.12",
+      "publico": "1.05",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121026-nbc100.html"
+    },
+    {
       "data": "2026-12-09",
       "horario": "8 PM",
       "programa": "Survivor",
@@ -333,23 +454,23 @@
     {
       "data": "2026-12-06",
       "horario": "7:30 PM",
-      "programa": "A Very Brady Christmas",
-      "rede": "CW",
-      "rating": "0.06",
-      "publico": "0.58",
-      "tipo": "",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.20",
+      "publico": "0.90",
+      "tipo": "Reprise",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-12626-tracker-barely.html"
     },
     {
       "data": "2026-12-06",
       "horario": "7:30 PM",
-      "programa": "Universal Basic Guys",
-      "rede": "FOX",
-      "rating": null,
-      "publico": null,
-      "tipo": "Reprise",
-      "obs": "parcial",
+      "programa": "A Very Brady Christmas",
+      "rede": "CW",
+      "rating": "0.06",
+      "publico": "0.58",
+      "tipo": "",
+      "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-12626-tracker-barely.html"
     },
     {
@@ -633,9 +754,9 @@
       "programa": "Cupertino",
       "rede": "CBS",
       "rating": "0.16",
-      "publico": null,
+      "publico": "3.15",
       "tipo": "",
-      "obs": "parcial",
+      "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-12326-grinch-and.html"
     },
     {
@@ -6745,5 +6866,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-13"
+  "ultima_verificacao": "2026-12-16"
 }
