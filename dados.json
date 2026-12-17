@@ -1,6 +1,237 @@
 {
   "registros": [
     {
+      "data": "2026-12-14",
+      "horario": "8 PM",
+      "programa": "St. Denis Medical",
+      "rede": "NBC",
+      "rating": "0.35",
+      "publico": "2.62",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "8 PM",
+      "programa": "FBI",
+      "rede": "CBS",
+      "rating": "0.35",
+      "publico": "5.85",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "8 PM",
+      "programa": "Celebrity Family Feud",
+      "rede": "ABC",
+      "rating": "0.28",
+      "publico": "2.97",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "8 PM",
+      "programa": "The Chosen: The Three Kings",
+      "rede": "FOX",
+      "rating": "0.16",
+      "publico": "1.56",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "8 PM",
+      "programa": "Dolly Parton's Coat of Many Colors",
+      "rede": "CW",
+      "rating": "0.04",
+      "publico": "0.56",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "8:30 PM",
+      "programa": "The Fall and Rise of Reggie Dinkins",
+      "rede": "NBC",
+      "rating": "0.23",
+      "publico": "1.68",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "9 PM",
+      "programa": "The Voice",
+      "rede": "NBC",
+      "rating": "0.28",
+      "publico": "4.13",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "9 PM",
+      "programa": "CIA",
+      "rede": "CBS",
+      "rating": "0.23",
+      "publico": "3.75",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "9 PM",
+      "programa": "Celebrity Family Feud",
+      "rede": "ABC",
+      "rating": "0.19",
+      "publico": "2.20",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "9:30 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "0.11",
+      "publico": "0.72",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "10 PM",
+      "programa": "Harlan Coben's Final Twist",
+      "rede": "CBS",
+      "rating": "0.14",
+      "publico": "2.00",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "10 PM",
+      "programa": "Press Your Luck",
+      "rede": "ABC",
+      "rating": "0.12",
+      "publico": "1.32",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "8 PM",
+      "programa": "The Simpsons",
+      "rede": "FOX",
+      "rating": "0.83",
+      "publico": "3.12",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "8 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "0.44",
+      "publico": "1.78",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "8 PM",
+      "programa": "The Price Is Right at Night: Live Holiday Special",
+      "rede": "CBS",
+      "rating": "0.37",
+      "publico": "4.70",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "8 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": "0.25",
+      "publico": "2.70",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "8 PM",
+      "programa": "The Fantastic Four: First Steps",
+      "rede": "ABC",
+      "rating": "0.14",
+      "publico": "1.39",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "9 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.30",
+      "publico": "1.10",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "9 PM",
+      "programa": "Marshals",
+      "rede": "CBS",
+      "rating": "0.22",
+      "publico": "3.49",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "9:30 PM",
+      "programa": "Grimsburg",
+      "rede": "FOX",
+      "rating": "0.23",
+      "publico": "0.87",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
+      "data": "2026-12-13",
+      "horario": "10 PM",
+      "programa": "Tracker",
+      "rede": "CBS",
+      "rating": "0.16",
+      "publico": "3.35",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html"
+    },
+    {
       "data": "2026-12-11",
       "horario": "8 PM",
       "programa": "A Saturday Night Live Christmas",
@@ -6943,5 +7174,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-16"
+  "ultima_verificacao": "2026-12-17"
 }
