@@ -1,6 +1,61 @@
 {
   "registros": [
     {
+      "data": "2026-12-15",
+      "horario": "9 PM",
+      "programa": "The Price Is Right at Night: Live Holiday Special",
+      "rede": "CBS",
+      "rating": "0.27",
+      "publico": "3.09",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-121526-nba-dominates.html"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "9 PM",
+      "programa": "High Potential",
+      "rede": "ABC",
+      "rating": "0.18",
+      "publico": "3.14",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-121526-nba-dominates.html"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "9 PM",
+      "programa": "Doc",
+      "rede": "FOX",
+      "rating": "0.10",
+      "publico": "1.01",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-121526-nba-dominates.html"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "10 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.17",
+      "publico": "1.83",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-121526-nba-dominates.html"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "10 PM",
+      "programa": "High Potential",
+      "rede": "ABC",
+      "rating": "0.17",
+      "publico": "2.76",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-121526-nba-dominates.html"
+    },
+    {
       "data": "2026-12-14",
       "horario": "8 PM",
       "programa": "St. Denis Medical",
@@ -117,7 +172,7 @@
       "rede": "CBS",
       "rating": "0.14",
       "publico": "2.00",
-      "tipo": "Final",
+      "tipo": "",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
     },
@@ -7164,6 +7219,11 @@
   ],
   "pendentes": [
     {
+      "data": "2026-12-11",
+      "url": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html",
+      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
+    },
+    {
       "data": "2026-11-15",
       "url": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
@@ -7174,5 +7234,5 @@
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-17"
+  "ultima_verificacao": "2026-12-20"
 }
