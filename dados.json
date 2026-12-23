@@ -1,6 +1,138 @@
 {
   "registros": [
     {
+      "data": "2026-12-16",
+      "horario": "8 PM",
+      "programa": "Survivor",
+      "rede": "CBS",
+      "rating": "0.86",
+      "publico": "4.83",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "8 PM",
+      "programa": "The Floor",
+      "rede": "FOX",
+      "rating": "0.37",
+      "publico": "2.75",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "8 PM",
+      "programa": "Frosty the Snowman",
+      "rede": "NBC",
+      "rating": "0.33",
+      "publico": "2.82",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "8 PM",
+      "programa": "Santa Claus is Comin' to Town",
+      "rede": "ABC",
+      "rating": "0.32",
+      "publico": "2.66",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "8 PM",
+      "programa": "World's Funniest Moments: Christmas",
+      "rede": "CW",
+      "rating": "0.07",
+      "publico": "0.66",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "8:30 PM",
+      "programa": "Shrek the Halls",
+      "rede": "NBC",
+      "rating": "0.30",
+      "publico": "2.33",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "9 PM",
+      "programa": "Dolly Parton's Magic Mountain Christmas",
+      "rede": "NBC",
+      "rating": "0.20",
+      "publico": "2.30",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "9 PM",
+      "programa": "Next Level Baker",
+      "rede": "FOX",
+      "rating": "0.20",
+      "publico": "1.11",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "9 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.19",
+      "publico": "1.55",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "9 PM",
+      "programa": "Grandma Got Run Over by a Reindeer",
+      "rede": "CW",
+      "rating": "0.05",
+      "publico": "0.43",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "9:30 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.15",
+      "publico": "1.56",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "10 PM",
+      "programa": "Shark Tank",
+      "rede": "ABC",
+      "rating": "0.11",
+      "publico": "1.12",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-121626-survivor.html"
+    },
+    {
       "data": "2026-12-15",
       "horario": "9 PM",
       "programa": "The Price Is Right at Night: Live Holiday Special",
@@ -58,10 +190,10 @@
     {
       "data": "2026-12-14",
       "horario": "8 PM",
-      "programa": "St. Denis Medical",
-      "rede": "NBC",
+      "programa": "FBI",
+      "rede": "CBS",
       "rating": "0.35",
-      "publico": "2.62",
+      "publico": "5.85",
       "tipo": "",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
@@ -69,10 +201,10 @@
     {
       "data": "2026-12-14",
       "horario": "8 PM",
-      "programa": "FBI",
-      "rede": "CBS",
-      "rating": "0.35",
-      "publico": "5.85",
+      "programa": "St. Denis Medical",
+      "rede": "NBC",
+      "rating": "0.33",
+      "publico": "2.62",
       "tipo": "",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-121426-st-denis.html"
@@ -2155,6 +2287,116 @@
       "tipo": "",
       "obs": "",
       "fonte": "https://www.thetvratingsguide.com/2026/11/monday-tv-ratings-111626-reggie-dinkins.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "1.54",
+      "publico": "5.75",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "The Simpsons",
+      "rede": "FOX",
+      "rating": "0.77",
+      "publico": "2.66",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "Marshals",
+      "rede": "CBS",
+      "rating": "0.45",
+      "publico": "7.09",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": "0.31",
+      "publico": "3.18",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "Sister Act 2: Back in the Habit",
+      "rede": "ABC",
+      "rating": "0.16",
+      "publico": "1.55",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "8 PM",
+      "programa": "Paul Blart: Mall Cop",
+      "rede": "CW",
+      "rating": "0.06",
+      "publico": "0.37",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "9 PM",
+      "programa": "Tracker",
+      "rede": "CBS",
+      "rating": "0.44",
+      "publico": "7.28",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "9 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.34",
+      "publico": "1.32",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "9:30 PM",
+      "programa": "Grimsburg",
+      "rede": "FOX",
+      "rating": "0.23",
+      "publico": "0.96",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
+    },
+    {
+      "data": "2026-11-15",
+      "horario": "10 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.16",
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html"
     },
     {
       "data": "2026-11-11",
@@ -7219,20 +7461,10 @@
   ],
   "pendentes": [
     {
-      "data": "2026-12-11",
-      "url": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121126-saturday-night.html",
-      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
-    },
-    {
-      "data": "2026-11-15",
-      "url": "https://www.thetvratingsguide.com/2026/11/sunday-tv-ratings-111526-animal-control.html",
-      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
-    },
-    {
       "data": "2026-10-23",
       "url": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-20"
+  "ultima_verificacao": "2026-12-23"
 }
