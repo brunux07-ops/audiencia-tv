@@ -1,6 +1,237 @@
 {
   "registros": [
     {
+      "data": "2026-12-18",
+      "horario": "8 PM",
+      "programa": "Sheriff Country",
+      "rede": "CBS",
+      "rating": "0.30",
+      "publico": "5.41",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "8 PM",
+      "programa": "What Would You Do?",
+      "rede": "ABC",
+      "rating": "0.29",
+      "publico": "2.71",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "8 PM",
+      "programa": "Sing Your Heart Out",
+      "rede": "NBC",
+      "rating": "0.13",
+      "publico": "1.64",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "8 PM",
+      "programa": "Hell's Kitchen",
+      "rede": "FOX",
+      "rating": "0.12",
+      "publico": "0.82",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "8 PM",
+      "programa": "The 94th Annual Hollywood Christmas Parade",
+      "rede": "CW",
+      "rating": "0.07",
+      "publico": "0.75",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "9 PM",
+      "programa": "Fire Country",
+      "rede": "CBS",
+      "rating": "0.26",
+      "publico": "4.13",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "9 PM",
+      "programa": "20/20",
+      "rede": "ABC",
+      "rating": "0.25",
+      "publico": "2.67",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "9 PM",
+      "programa": "MLS Cup",
+      "rede": "FOX",
+      "rating": "0.17",
+      "publico": "0.71",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "9 PM",
+      "programa": "Dateline NBC",
+      "rede": "NBC",
+      "rating": "0.14",
+      "publico": "1.70",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "10 PM",
+      "programa": "Boston Blue",
+      "rede": "CBS",
+      "rating": "0.21",
+      "publico": "3.65",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/friday-tv-ratings-121826-repeat-of-what.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "8 PM",
+      "programa": "Rudolph the Red-Nosed Reindeer",
+      "rede": "NBC",
+      "rating": "0.32",
+      "publico": "3.10",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "8 PM",
+      "programa": "iHeartRadio Jingle Ball 2026",
+      "rede": "ABC",
+      "rating": "0.28",
+      "publico": "2.21",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "8 PM",
+      "programa": "I Love Lucy: 75 Years of Laughter",
+      "rede": "CBS",
+      "rating": "0.28",
+      "publico": "4.48",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "8 PM",
+      "programa": "Next Level Baker",
+      "rede": "FOX",
+      "rating": "0.19",
+      "publico": "1.40",
+      "tipo": "Final",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "8 PM",
+      "programa": "Masters of Illusion: Christmas Magic",
+      "rede": "CW",
+      "rating": null,
+      "publico": null,
+      "tipo": "",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "9 PM",
+      "programa": "I Love Lucy Colorized Christmas Special",
+      "rede": "CBS",
+      "rating": "0.25",
+      "publico": "4.04",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "9 PM",
+      "programa": "Dig (Broadcast Preview)",
+      "rede": "NBC",
+      "rating": "0.17",
+      "publico": "1.66",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "9 PM",
+      "programa": "The Light of Christmas with the Tabernacle Choir",
+      "rede": "CW",
+      "rating": null,
+      "publico": null,
+      "tipo": "",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "10 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.14",
+      "publico": "2.11",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "10 PM",
+      "programa": "Dancing with the Holidays",
+      "rede": "ABC",
+      "rating": "0.12",
+      "publico": "1.52",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "10 PM",
+      "programa": "Christmas with Snoop",
+      "rede": "NBC",
+      "rating": "0.11",
+      "publico": "1.06",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/thursday-tv-ratings-121726-iheartradio.html"
+    },
+    {
       "data": "2026-12-16",
       "horario": "8 PM",
       "programa": "Survivor",
@@ -7461,10 +7692,15 @@
   ],
   "pendentes": [
     {
+      "data": "2026-12-13",
+      "url": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html",
+      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
+    },
+    {
       "data": "2026-10-23",
       "url": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-23"
+  "ultima_verificacao": "2026-12-24"
 }
