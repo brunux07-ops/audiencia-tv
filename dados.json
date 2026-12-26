@@ -1,6 +1,182 @@
 {
   "registros": [
     {
+      "data": "2026-12-21",
+      "horario": "8:30 PM",
+      "programa": "The Fall and Rise of Reggie Dinkins",
+      "rede": "NBC",
+      "rating": "0.26",
+      "publico": "1.59",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-122126-fall-and-rise.html"
+    },
+    {
+      "data": "2026-12-21",
+      "horario": "9 PM",
+      "programa": "A Saturday Night Live Christmas",
+      "rede": "NBC",
+      "rating": "0.28",
+      "publico": "1.68",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-122126-fall-and-rise.html"
+    },
+    {
+      "data": "2026-12-21",
+      "horario": "9 PM",
+      "programa": "FBI",
+      "rede": "CBS",
+      "rating": "0.16",
+      "publico": "2.62",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-122126-fall-and-rise.html"
+    },
+    {
+      "data": "2026-12-21",
+      "horario": "10 PM",
+      "programa": "Harlan Coben's Final Twist",
+      "rede": "CBS",
+      "rating": "0.14",
+      "publico": "2.02",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/monday-tv-ratings-122126-fall-and-rise.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "7:30 PM",
+      "programa": "60 Minutes",
+      "rede": "CBS",
+      "rating": "1.11",
+      "publico": "8.67",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "7:30 PM",
+      "programa": "The Wizard of Oz",
+      "rede": "CW",
+      "rating": "0.08",
+      "publico": "0.62",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "7:30 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": null,
+      "publico": null,
+      "tipo": "Reprise",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "8 PM",
+      "programa": "Cupertino",
+      "rede": "CBS",
+      "rating": "0.47",
+      "publico": "3.53",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "8 PM",
+      "programa": "America's Funniest Home Videos",
+      "rede": "ABC",
+      "rating": "0.24",
+      "publico": "2.54",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "8 PM",
+      "programa": "The Simpsons",
+      "rede": "FOX",
+      "rating": "0.20",
+      "publico": "0.81",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "8 PM",
+      "programa": "Animal Control",
+      "rede": "FOX",
+      "rating": "0.16",
+      "publico": "0.83",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "8 PM",
+      "programa": "Father of the Bride",
+      "rede": "ABC",
+      "rating": "0.14",
+      "publico": "1.52",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "9 PM",
+      "programa": "Universal Basic Guys",
+      "rede": "FOX",
+      "rating": "0.10",
+      "publico": "0.48",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "9:30 PM",
+      "programa": "Tracker",
+      "rede": "CBS",
+      "rating": "0.34",
+      "publico": "3.59",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "9:30 PM",
+      "programa": "Grimsburg",
+      "rede": "FOX",
+      "rating": "0.08",
+      "publico": "0.40",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
+      "data": "2026-12-20",
+      "horario": "10:30 PM",
+      "programa": "FBI",
+      "rede": "CBS",
+      "rating": "0.20",
+      "publico": "2.50",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-122026-60-minutes.html"
+    },
+    {
       "data": "2026-12-18",
       "horario": "8 PM",
       "programa": "Sheriff Country",
@@ -7692,15 +7868,10 @@
   ],
   "pendentes": [
     {
-      "data": "2026-12-13",
-      "url": "https://www.thetvratingsguide.com/2026/12/sunday-tv-ratings-121326-price-is-right.html",
-      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
-    },
-    {
       "data": "2026-10-23",
       "url": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html",
       "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
     }
   ],
-  "ultima_verificacao": "2026-12-24"
+  "ultima_verificacao": "2026-12-26"
 }
