@@ -1,6 +1,193 @@
 {
   "registros": [
     {
+      "data": "2026-12-23",
+      "horario": "8 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.37",
+      "publico": "2.87",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "8 PM",
+      "programa": "Chicago Med",
+      "rede": "NBC",
+      "rating": "0.25",
+      "publico": "3.08",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "8 PM",
+      "programa": "Reindeer in Here",
+      "rede": "CBS",
+      "rating": "0.23",
+      "publico": "1.96",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "8 PM",
+      "programa": "The Faithful",
+      "rede": "FOX",
+      "rating": "0.10",
+      "publico": "0.88",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "8 PM",
+      "programa": "Poinsettia Bowl: Stanford v. OR St.",
+      "rede": "CW",
+      "rating": null,
+      "publico": null,
+      "tipo": "",
+      "obs": "parcial",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "8:30 PM",
+      "programa": "Shifting Gears",
+      "rede": "ABC",
+      "rating": "0.32",
+      "publico": "2.41",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "9 PM",
+      "programa": "The Santa Clause",
+      "rede": "ABC",
+      "rating": "0.36",
+      "publico": "2.54",
+      "tipo": "",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "9 PM",
+      "programa": "Chicago Fire",
+      "rede": "NBC",
+      "rating": "0.21",
+      "publico": "2.53",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "9 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.20",
+      "publico": "1.28",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "9:30 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.17",
+      "publico": "1.08",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "10 PM",
+      "programa": "Chicago PD",
+      "rede": "NBC",
+      "rating": "0.17",
+      "publico": "1.96",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "10 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.12",
+      "publico": "1.01",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "10:30 PM",
+      "programa": "Eternally Yours",
+      "rede": "CBS",
+      "rating": "0.10",
+      "publico": "0.95",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/wednesday-tv-ratings-122326-santa.html"
+    },
+    {
+      "data": "2026-12-22",
+      "horario": "9 PM",
+      "programa": "NCIS: New York",
+      "rede": "CBS",
+      "rating": "0.28",
+      "publico": "2.68",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-122226-high.html"
+    },
+    {
+      "data": "2026-12-22",
+      "horario": "9 PM",
+      "programa": "High Potential",
+      "rede": "ABC",
+      "rating": "0.26",
+      "publico": "2.77",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-122226-high.html"
+    },
+    {
+      "data": "2026-12-22",
+      "horario": "10 PM",
+      "programa": "High Potential",
+      "rede": "ABC",
+      "rating": "0.21",
+      "publico": "2.58",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-122226-high.html"
+    },
+    {
+      "data": "2026-12-22",
+      "horario": "10 PM",
+      "programa": "NCIS",
+      "rede": "CBS",
+      "rating": "0.18",
+      "publico": "2.43",
+      "tipo": "Reprise",
+      "obs": "",
+      "fonte": "https://www.thetvratingsguide.com/2026/12/tuesday-tv-ratings-122226-high.html"
+    },
+    {
       "data": "2026-12-21",
       "horario": "8:30 PM",
       "programa": "The Fall and Rise of Reggie Dinkins",
@@ -4563,7 +4750,7 @@
       "publico": "3.05",
       "tipo": "Estreia da série",
       "obs": "",
-      "fonte": ""
+      "fonte": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html"
     },
     {
       "data": "2026-10-23",
@@ -4571,10 +4758,10 @@
       "programa": "Fire Country",
       "rede": "CBS",
       "rating": "0.28",
-      "publico": "4.2",
+      "publico": "4.20",
       "tipo": "",
       "obs": "",
-      "fonte": ""
+      "fonte": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html"
     },
     {
       "data": "2026-10-23",
@@ -4585,7 +4772,7 @@
       "publico": "2.23",
       "tipo": "",
       "obs": "",
-      "fonte": ""
+      "fonte": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html"
     },
     {
       "data": "2026-10-23",
@@ -4596,7 +4783,7 @@
       "publico": "2.52",
       "tipo": "",
       "obs": "",
-      "fonte": ""
+      "fonte": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html"
     },
     {
       "data": "2026-10-23",
@@ -4607,7 +4794,7 @@
       "publico": "3.83",
       "tipo": "",
       "obs": "",
-      "fonte": ""
+      "fonte": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html"
     },
     {
       "data": "2026-10-22",
@@ -7866,12 +8053,6 @@
       "fonte": ""
     }
   ],
-  "pendentes": [
-    {
-      "data": "2026-10-23",
-      "url": "https://www.thetvratingsguide.com/2026/10/friday-tv-ratings-102326-tepid-start.html",
-      "motivo": "Acesso indisponivel ou tabela nao interpretada; tentar novamente"
-    }
-  ],
-  "ultima_verificacao": "2026-12-26"
+  "pendentes": [],
+  "ultima_verificacao": "2026-12-30"
 }
